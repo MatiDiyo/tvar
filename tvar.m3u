@@ -7,10 +7,13 @@ https://tv.streamcasthd.com:3641/live/canal2mdplive.m3u8
 #EXTVLCOPT:http-user-agent=iPhone
 https://secure.f.qaotic.net/a12/ngrp:canal10mdq-100044_all/playlist_720p.m3u8
 
+#EXTINF:-1 tvg-id="ELTrece.ar" tvg-logo="https://i.imgur.com/QNRPn06.png",El Trece
+https://live-01-02-eltrece.vodgc.net/eltrecetv/tracks-v1a1/mono.m3u8
+
 #EXTINF:-1 tvg-id="TN.ar" tvg-logo="https://i.imgur.com/vFwPhPS.png",TN
 https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index_TN_DAI_Beta_1080.m3u8
 
-#EXTINF:-1 tvg-id="Canal9Televida.ar" tvg-logo="https://i.imgur.com/239eSZa.png",Canal 9 Televida
+#EXTINF:-1 tvg-id="Canal9Televida.ar" tvg-logo="https://i.imgur.com/vFwPhPS.png",Canal 9 Televida
 https://unlimited1-saopaulo.dps.live/televidaar/televidaar.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TVPublica.ar" tvg-logo="https://i.imgur.com/RTGABT2.png" ,Canal 7
@@ -67,7 +70,7 @@ https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8
 #EXTINF:-1 tvg-id="TVE_STAR.TV" tvg-logo="https://i.imgur.com/GErac6t.png" ,Star
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_1080.m3u8
 
-#EXTINF:-1 tvg-id="Atres Series HD.cl" tvg-logo="https://i.imgur.com/OsZ8Dba.png" ,Atreseries
+#EXTINF:-1 tvg-id="Canal Atreseries.cl" tvg-logo="https://i.imgur.com/OsZ8Dba.png" ,Atreseries
 https://iptv.bitred.cl/a3series/index.m3u8
 
 #EXTINF:-1 tvg-id="EuropaEuropa.ar" tvg-logo="https://i.imgur.com/qsqrHAX.png" ,Europa Europa
@@ -76,16 +79,16 @@ https://iptv.bitred.cl/EUROPAEUROPA_HD/index.m3u8
 #EXTINF:-1 tvg-id="ElGourmet.ar" tvg-logo="https://i.imgur.com/hwM1lAf.png" ,El Gourmet
 https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
 
-#EXTINF:-1 tvg-id="Discovery HD.cl" tvg-logo="https://i.imgur.com/aQn6yPA.png" ,Discovery Channel
+#EXTINF:-1 tvg-id="Discovery Channel.cl" tvg-logo="https://i.imgur.com/aQn6yPA.png" ,Discovery Channel
 https://iptv.bitred.cl/discovery_channel/index.m3u8
 
-#EXTINF:-1 tvg-id="HOME & HEALTH HD.cl" tvg-logo="https://i.imgur.com/ve2EFiz.png" ,Discovery Home & Health
+#EXTINF:-1 tvg-id="Discovery Home & Health.cl" tvg-logo="https://i.imgur.com/ve2EFiz.png" ,Discovery Home & Health
 https://iptv.bitred.cl/discovery_hh/index.m3u8
 
-#EXTINF:-1 tvg-id="DISCOVERY WORLD HD.cl" tvg-logo="https://i.imgur.com/Xvk8mI5.png" ,Discovery World
+#EXTINF:-1 tvg-id="Canal Discovery World Latinoamérica.cl" tvg-logo="https://i.imgur.com/Xvk8mI5.png" ,Discovery World
 https://iptv.bitred.cl/discovery_world/index.m3u8
 
-#EXTINF:-1 tvg-id="DISCOVERY HD THEATER.cl" tvg-logo="https://i.imgur.com/Gyh39to.png" ,Discovery Theater
+#EXTINF:-1 tvg-id="DiscoveryTheater.cl" tvg-logo="https://i.imgur.com/Gyh39to.png" ,Discovery Theater
 https://iptv.bitred.cl/discovery_theater/index.m3u8
 
 #EXTINF:-1 tvg-id="France24enEspañol.ar" tvg-logo="https://i.imgur.com/oGSzTel.png" ,France24
