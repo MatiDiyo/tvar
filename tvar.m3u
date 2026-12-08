@@ -13,7 +13,7 @@ https://live-01-02-eltrece.vodgc.net/eltrecetv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="TN.ar" tvg-logo="https://i.imgur.com/vFwPhPS.png",TN
 https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index_TN_DAI_Beta_1080.m3u8
 
-#EXTINF:-1 tvg-id="Canal9Televida.ar" tvg-logo="https://i.imgur.com/vFwPhPS.png",Canal 9 Televida
+#EXTINF:-1 tvg-id="Canal9Televida.ar" tvg-logo="https://i.imgur.com/239eSZa.png",Canal 9 Televida
 https://unlimited1-saopaulo.dps.live/televidaar/televidaar.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TVPublica.ar" tvg-logo="https://i.imgur.com/RTGABT2.png" ,Canal 7
@@ -25,8 +25,7 @@ https://secure.f.qaotic.net/b16/ngrp:c7_vivo01_dai_source-20001_all/playlist_720
 https://secure.f.qaotic.net/a07/ngrp:americahls-100056_all/playlist_720p.m3u8
 
 #EXTINF:-1 tvg-id="A24.ar" tvg-logo="https://i.imgur.com/hrMmvWz.png" ,A24
-#EXTVLCOPT:http-user-agent=iPhone
-https://secure.f.qaotic.net/a12/ngrp:a24-100056_all/a24-100056_720p.m3u8
+https://a24-live.argosworkspace.com/a24/index.m3u8
 
 #EXTINF:-1 tvg-id="NetTV.ar" tvg-logo="https://i.imgur.com/bhO0BX6.png" ,NET TV
 #EXTVLCOPT:http-user-agent=iPhone
