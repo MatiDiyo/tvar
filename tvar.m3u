@@ -25,7 +25,8 @@ https://secure.f.qaotic.net/b16/ngrp:c7_vivo01_dai_source-20001_all/playlist_720
 https://secure.f.qaotic.net/a07/ngrp:americahls-100056_all/playlist_720p.m3u8
 
 #EXTINF:-1 tvg-id="A24.ar" tvg-logo="https://i.imgur.com/hrMmvWz.png" ,A24
-https://a24-live.argosworkspace.com/a24/index.m3u8
+#EXTVLCOPT:http-user-agent=iPhone
+https://secure.f.qaotic.net/a15/ngrp:a24-100056_all/playlist_720p.m3u8
 
 #EXTINF:-1 tvg-id="NetTV.ar" tvg-logo="https://i.imgur.com/bhO0BX6.png" ,NET TV
 #EXTVLCOPT:http-user-agent=iPhone
