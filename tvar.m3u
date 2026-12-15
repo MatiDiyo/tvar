@@ -25,8 +25,7 @@ https://secure.f.qaotic.net/b16/ngrp:c7_vivo01_dai_source-20001_all/playlist_720
 https://secure.f.qaotic.net/a07/ngrp:americahls-100056_all/playlist_720p.m3u8
 
 #EXTINF:-1 tvg-id="A24.ar" tvg-logo="https://i.imgur.com/hrMmvWz.png" ,A24
-#EXTVLCOPT:http-user-agent=iPhone
-https://secure.f.qaotic.net/a15/ngrp:a24-100056_all/playlist_720p.m3u8
+https://a24-live.argosworkspace.com/a24/index.m3u8
 
 #EXTINF:-1 tvg-id="NetTV.ar" tvg-logo="https://i.imgur.com/bhO0BX6.png" ,NET TV
 #EXTVLCOPT:http-user-agent=iPhone
@@ -79,13 +78,13 @@ https://iptv.bitred.cl/EUROPAEUROPA_HD/index.m3u8
 #EXTINF:-1 tvg-id="ElGourmet.ar" tvg-logo="https://i.imgur.com/hwM1lAf.png" ,El Gourmet
 https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
 
-#EXTINF:-1 tvg-id="Discovery Channel.cl" tvg-logo="https://i.imgur.com/aQn6yPA.png" ,Discovery Channel
+#EXTINF:-1 tvg-id="DiscoveryChannel.cl" tvg-logo="https://i.imgur.com/aQn6yPA.png" ,Discovery Channel
 https://iptv.bitred.cl/discovery_channel/index.m3u8
 
-#EXTINF:-1 tvg-id="Discovery Home & Health.cl" tvg-logo="https://i.imgur.com/ve2EFiz.png" ,Discovery Home & Health
+#EXTINF:-1 tvg-id="DiscoveryHome&amp;Health.cl" tvg-logo="https://i.imgur.com/ve2EFiz.png" ,Discovery Home & Health
 https://iptv.bitred.cl/discovery_hh/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal Discovery World Latinoamérica.cl" tvg-logo="https://i.imgur.com/Xvk8mI5.png" ,Discovery World
+#EXTINF:-1 tvg-id="DiscoveryWorld.cl" tvg-logo="https://i.imgur.com/Xvk8mI5.png" ,Discovery World
 https://iptv.bitred.cl/discovery_world/index.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryTheater.cl" tvg-logo="https://i.imgur.com/Gyh39to.png" ,Discovery Theater
@@ -105,3 +104,4 @@ https://the-pet-collective-international-es.samsung.wurl.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/w1Ll7DX.png" ,Canal 79 Mar del Plata
 https://streamconex.com:19360/mardelplata/mardelplata.m3u8
+
