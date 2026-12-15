@@ -78,13 +78,13 @@ https://iptv.bitred.cl/EUROPAEUROPA_HD/index.m3u8
 #EXTINF:-1 tvg-id="ElGourmet.ar" tvg-logo="https://i.imgur.com/hwM1lAf.png" ,El Gourmet
 https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
 
-#EXTINF:-1 tvg-id="DiscoveryChannel.cl" tvg-logo="https://i.imgur.com/aQn6yPA.png" ,Discovery Channel
+#EXTINF:-1 tvg-id="Discovery Channel.cl" tvg-logo="https://i.imgur.com/aQn6yPA.png" ,Discovery Channel
 https://iptv.bitred.cl/discovery_channel/index.m3u8
 
-#EXTINF:-1 tvg-id="DiscoveryHome&amp;Health.cl" tvg-logo="https://i.imgur.com/ve2EFiz.png" ,Discovery Home & Health
+#EXTINF:-1 tvg-id="Discovery Home & Health.cl" tvg-logo="https://i.imgur.com/ve2EFiz.png" ,Discovery Home & Health
 https://iptv.bitred.cl/discovery_hh/index.m3u8
 
-#EXTINF:-1 tvg-id="DiscoveryWorld.cl" tvg-logo="https://i.imgur.com/Xvk8mI5.png" ,Discovery World
+#EXTINF:-1 tvg-id="Canal Discovery World Latinoamérica.cl" tvg-logo="https://i.imgur.com/Xvk8mI5.png" ,Discovery World
 https://iptv.bitred.cl/discovery_world/index.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryTheater.cl" tvg-logo="https://i.imgur.com/Gyh39to.png" ,Discovery Theater
