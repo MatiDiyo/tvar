@@ -10,14 +10,11 @@ https://secure.f.qaotic.net/a12/ngrp:canal10mdq-100044_all/playlist_720p.m3u8
 #EXTINF:-1 tvg-id="ELTrece.ar" tvg-logo="https://i.imgur.com/QNRPn06.png",El Trece
 https://live-01-02-eltrece.vodgc.net/eltrecetv/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-id="ELTrece.ar" tvg-logo="https://i.imgur.com/QNRPn06.png",El Trece 2
-http://190.108.83.69:8000/play/a01d/index.m3u8
+#EXTINF:-1 tvg-id="Telefe.ar" tvg-logo="https://i.imgur.com/kGC1CJu.png",Telefé
+http://190.108.83.69:8000/play/a08l/index.m3u8
 
 #EXTINF:-1 tvg-id="TN.ar" tvg-logo="https://i.imgur.com/vFwPhPS.png",TN
 https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index_TN_DAI_Beta_1080.m3u8
-
-#EXTINF:-1 tvg-id="Canal9Televida.ar" tvg-logo="https://i.imgur.com/239eSZa.png",Canal 9 Televida
-https://unlimited1-saopaulo.dps.live/televidaar/televidaar.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TVPublica.ar" tvg-logo="https://i.imgur.com/RTGABT2.png" ,Canal 7
 #EXTVLCOPT:http-user-agent=iPhone
@@ -49,9 +46,6 @@ https://live-04-11-tyc24.vodgc.net/tyc24/index_tyc24_1080.m3u8
 #EXTINF:-1 tvg-id="ElGarage.ar" tvg-logo="https://i.imgur.com/HJtHdNh.png" ,El Garage TV
 https://stream1.sersat.com/hls/garagetv.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/nhVsMnG.png" ,Titan Channel
-https://iptv.bitred.cl/titan_channel/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ivACEOb.png" ,VClassicTV
 https://5eaccbab48461.streamlock.net:1936/8264/8264/chunklist_w1206826015.m3u8
 
@@ -67,20 +61,32 @@ https://amg00627-banijay-amg00627c50-lg-mx-9948.playouts.now.amagi.tv/playlist/a
 #EXTINF:-1 tvg-logo="https://i.imgur.com/fMVvMAA.png" ,Camino al cielo
 https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99992151&ads.xumo_streamId=99992151&ads.channelId=99992151&ads.inventory_router_id=377&ads.csid=lgchannels_mx_autopistaalcielo_ssai&ads.channelName=FilmRiseTrueCrimeMexico&ads.xumo_contentName=FilmRiseTrueCrimeMexico&ads.xumo_contentId=2648&ads.xumo_providerName=FilmRiseTrueCrimeMexico&ads.xumo_providerId=2648&ads.content_category=IAB1-7&ads.content_genre=Entertainment,Drama,GD&ads.content_language=es&ads.content_rating=tv-g&ads.coppa=0&ads._fw_content_genre=Entertainment,Drama,GD&aws.brightLineAdSignalingEnabled=true&ads.did=[IFA]&ads.is_lat=[LMT]&ads.us_privacy=[US_PRIVACY]&ads.gdpr=[GDPR]&ads.gdpr_consent=[GDPR_CONSENT]&ads.devicemake=[DEVICE_MAKE]&ads.appName=[APP_NAME]&ads.app_bundle=[APP_BUNDLE]&ads.app_version=[APP_VERSION]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.app_storeurl=[APP_STOREURL]
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/7uI8E6N.png" ,Los Simpsons
-https://183.giatvcdn.com/ssh101/ssh101/simptestnews/chunks.m3u8
+#EXTINF:-1 tvg-id="StarChannel.cl" tvg-logo="https://i.imgur.com/e2N2rOO.png",Star Channel
+http://190.108.83.69:8000/play/a04j/index.m3u8
+
+#EXTINF:-1 tvg-id="CanalCinecanal.cl" tvg-logo="https://i.imgur.com/8dwRZy0.png",Cinecanal
+http://190.108.83.69:8000/play/a048/index.m3u8
+
+#EXTINF:-1 tvg-id="TNT.cl" tvg-logo="https://i.imgur.com/J7XNa3I.png",TNT
+http://190.108.83.69:8000/play/a047/index.m3u8
+
+#EXTINF:-1 tvg-id="CanalSpace.cl" tvg-logo="https://i.imgur.com/9PPD47z.png",Space
+http://190.108.83.69:8000/play/a0da/index.m3u8
+
+#EXTINF:-1 tvg-id="FX.cl" tvg-logo="https://i.imgur.com/ia5IMS9.png",FX
+http://190.108.83.69:8000/play/a04i/index.m3u8
+
+#EXTINF:-1 tvg-id="CanalSony.cl" tvg-logo="https://i.imgur.com/4kMeE10.png" ,Sony Channel
+http://190.108.83.69:8000/play/a04a/index.m3u8
+
+#EXTINF:-1 tvg-id="CanalWarnerTV.cl" tvg-logo="https://i.imgur.com/fqnCxuI.png" ,Warner TV
+http://190.108.83.69:8000/play/a04b/index.m3u8
+
+#EXTINF:-1 tvg-id="HBO.cl" tvg-logo="https://i.imgur.com/L0Iujsn.png" ,HBO
+http://190.108.83.69:8000/play/a035/index.m3u8
 
 #EXTINF:-1 tvg-id="TVE.ar" tvg-logo="https://i.imgur.com/m8qUDB9.png" ,TVE
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8
-
-#EXTINF:-1 tvg-id="TVE_STAR.TV" tvg-logo="https://i.imgur.com/GErac6t.png" ,Star
-https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_1080.m3u8
-
-#EXTINF:-1 tvg-id="Canal Atreseries.cl" tvg-logo="https://i.imgur.com/OsZ8Dba.png" ,Atreseries
-https://iptv.bitred.cl/a3series/index.m3u8
-
-#EXTINF:-1 tvg-id="EuropaEuropa.ar" tvg-logo="https://i.imgur.com/qsqrHAX.png" ,Europa Europa
-https://iptv.bitred.cl/EUROPAEUROPA_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="ElGourmet.ar" tvg-logo="https://i.imgur.com/hwM1lAf.png" ,El Gourmet
 https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
@@ -100,19 +106,9 @@ https://iptv.bitred.cl/discovery_theater/index.m3u8
 #EXTINF:-1 tvg-id="France24enEspañol.ar" tvg-logo="https://i.imgur.com/oGSzTel.png" ,France24
 https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8
 
-#EXTINF:-1 tvg-id="Euronews.cl" tvg-logo="https://i.imgur.com/A9Z66CO.png" ,Euronews
-https://iptv.bitred.cl/euronews/index.m3u8
-
-#EXTINF:-1 tvg-id="NTN24.co" tvg-logo="https://i.imgur.com/6p4hN1Y.png" ,NTN24
-https://stream1.bitred.cl/ntn24/index.m3u8
-
-#EXTINF:-1 tvg-id="ArgentinisimaSatelital.ar" tvg-logo="https://i.imgur.com/ad6tj3U.png" ,Argentinísima Satelital
-https://stream1.sersat.com/hls/argentinisima.m3u8
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/F4hEPMK.png" ,The Pet Collective
 https://the-pet-collective-international-es.samsung.wurl.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/w1Ll7DX.png" ,Canal 79 Mar del Plata
 https://streamconex.com:19360/mardelplata/mardelplata.m3u8
-
 
