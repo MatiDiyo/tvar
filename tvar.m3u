@@ -10,6 +10,9 @@ https://secure.f.qaotic.net/a12/ngrp:canal10mdq-100044_all/playlist_720p.m3u8
 #EXTINF:-1 tvg-id="ELTrece.ar" tvg-logo="https://i.imgur.com/QNRPn06.png",El Trece
 https://live-01-02-eltrece.vodgc.net/eltrecetv/tracks-v1a1/mono.m3u8
 
+#EXTINF:-1 tvg-id="ELTrece.ar" tvg-logo="https://i.imgur.com/QNRPn06.png",El Trece 2
+http://190.108.83.69:8000/play/a01d/index.m3u8
+
 #EXTINF:-1 tvg-id="TN.ar" tvg-logo="https://i.imgur.com/vFwPhPS.png",TN
 https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index_TN_DAI_Beta_1080.m3u8
 
